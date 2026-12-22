@@ -1,4 +1,5 @@
 import React from 'react';
+import { resolveAssetImageUrl } from '../lib/images';
 import { X } from 'lucide-react';
 
 export function Button({
@@ -413,8 +414,14 @@ export function SafeBanner({
   alt: string;
   className?: string;
 }) {
+  const resolvedSrc = resolveAssetImageUrl(src);
   const [failed, setFailed] = React.useState(false);
-  if (!src || failed) {
+
+  React.useEffect(() => {
+    setFailed(false);
+  }, [resolvedSrc]);
+
+  if (!resolvedSrc || failed) {
     return (
       <div
         className={`${className} bg-[#172554]/80 flex items-center justify-center text-white/85 text-xs font-medium px-4 text-center`}
@@ -425,7 +432,7 @@ export function SafeBanner({
   }
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}

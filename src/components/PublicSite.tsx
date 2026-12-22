@@ -35,6 +35,7 @@ import {
   Youtube,
 } from 'lucide-react';
 import { apiRequest, formatShortDate } from '../lib/api';
+import { HERO_STUDIO_IMAGE, SHOWCASE_TEAM_IMAGE } from '../lib/images';
 import { useTheme } from '../context/ThemeContext';
 import { useToast } from '../context/ToastContext';
 import { useAuth } from '../context/AuthContext';
@@ -625,7 +626,7 @@ export function HomePage({
           <div className="lg:col-span-6 flex">
             <div className="relative w-full rounded-2xl overflow-hidden border glass-divider bg-[#0F172A] shadow-[0_24px_60px_rgba(15,23,42,0.16)] dark:shadow-[0_24px_60px_rgba(2,6,23,0.55)]">
               <SafeBanner
-                src="/src/assets/images/hero_hacksphere_studio_1797838079472.jpg"
+                src={HERO_STUDIO_IMAGE}
                 alt="Engineers and university teams collaborating inside a sunlit innovation auditorium during a ANEXA hackathon"
                 className="w-full h-72 sm:h-96 lg:h-full object-cover"
               />
@@ -724,7 +725,7 @@ export function HomePage({
             <div className="lg:col-span-5 flex">
               <div className="w-full rounded-2xl overflow-hidden border glass-divider bg-[#0F172A]">
                 <SafeBanner
-                  src="/src/assets/images/showcase_team_collab_1797870073680.jpg"
+                  src={SHOWCASE_TEAM_IMAGE}
                   alt="Diverse hackathon team sketching system architecture together around laptops"
                   className="w-full h-72 sm:h-96 lg:h-full object-cover"
                 />

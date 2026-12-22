@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Plus, Trash2 } from 'lucide-react';
 import { apiRequest } from '../lib/api';
+import { resolveAssetImageUrl } from '../lib/images';
 import { useToast } from '../context/ToastContext';
 import { Button, Input, MetaLine, Select, Textarea } from './ui';
 
@@ -210,7 +211,7 @@ export function HackathonWizard({
                       : 'border-white/50 dark:border-white/10'
                   }`}
                 >
-                  <img src={b.url} alt={b.label} className="w-full h-24 object-cover" />
+                  <img src={resolveAssetImageUrl(b.url)} alt={b.label} className="w-full h-24 object-cover" />
                   <p className="px-2.5 py-1.5 text-xs font-medium text-[#172033] dark:text-[#F8FAFC]">{b.label}</p>
                 </button>
               ))}

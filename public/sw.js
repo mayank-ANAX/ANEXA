@@ -2,7 +2,7 @@
 // Caches ONLY public static shell assets and offline fallback page.
 // Strictly NEVER caches /api/*, /socket.io/*, mutations, or authenticated responses.
 
-const CACHE_NAME = 'anexa-static-v1';
+const CACHE_NAME = 'anexa-static-v2';
 const STATIC_ASSETS = [
   '/offline.html',
   '/manifest.webmanifest',
@@ -73,7 +73,7 @@ self.addEventListener('fetch', (event) => {
           }
           return res;
         })
-        .catch(() => cached);
+        .catch(() => cached || Response.error());
     })
   );
 });
