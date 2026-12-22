@@ -1,0 +1,6 @@
+{
+  "name": "ANEXA",
+  "description": "AI-powered multi-organization hackathon management platform to create, run, evaluate, and coordinate online and hybrid hackathons from one workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

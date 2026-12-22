@@ -1,0 +1,174 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Shared hardened primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function isValidUserProfileKeysOnCreate(data) {
+      return data.keys().hasAll(['userId', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'displayName', 'email', 'createdAt', 'updatedAt']);
+    }
+
+    function isValidUserProfile(data) {
+      return data.userId is string
+        && isValidId(data.userId)
+        && data.userId == request.auth.uid
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 120
+        && data.email is string
+        && data.email.size() >= 3
+        && data.email.size() <= 180
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidArtifactKeysOnCreate(data) {
+      return data.keys().hasAll([
+          'ownerId',
+          'organizationId',
+          'fileName',
+          'contentType',
+          'sizeBytes',
+          'storagePath',
+          'downloadUrl',
+          'category',
+          'status',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId',
+          'organizationId',
+          'hackathonId',
+          'fileName',
+          'contentType',
+          'sizeBytes',
+          'storagePath',
+          'downloadUrl',
+          'category',
+          'status',
+          'createdAt',
+          'updatedAt'
+        ]);
+    }
+
+    function isValidFileArtifact(data) {
+      return data.ownerId is string
+        && isValidId(data.ownerId)
+        && data.ownerId == request.auth.uid
+        && data.organizationId is string
+        && isValidId(data.organizationId)
+        && (!('hackathonId' in data) || (data.hackathonId is string && isValidId(data.hackathonId)))
+        && data.fileName is string
+        && data.fileName.size() >= 1
+        && data.fileName.size() <= 200
+        && data.contentType is string
+        && data.contentType.size() >= 1
+        && data.contentType.size() <= 120
+        && data.sizeBytes is number
+        && data.sizeBytes >= 1
+        && data.sizeBytes <= 26214400
+        && data.storagePath is string
+        && data.storagePath.size() >= 1
+        && data.storagePath.size() <= 320
+        && data.storagePath.matches('^artifacts/' + request.auth.uid + '/.*')
+        && data.downloadUrl is string
+        && data.downloadUrl.size() >= 8
+        && data.downloadUrl.size() <= 1000
+        && data.downloadUrl.matches('^https://.*')
+        && data.category in ['submission_deck', 'verification_pdf', 'banner', 'avatar', 'backup', 'other']
+        && data.status in ['active', 'archived', 'deleted']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Private owner-only user profile (PII email strictly isolated to owner)
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfileKeysOnCreate(incoming())
+        && isValidUserProfile(incoming())
+        && incoming().userId == userId
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().userId == existing().userId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'updatedAt']);
+
+      allow delete: if false;
+
+      // Owner-scoped Firebase Storage artifact metadata (Master Gate: requires parent user doc)
+      match /artifacts/{artifactId} {
+        allow get: if isOwner(userId) && isValidId(userId) && isValidId(artifactId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+        allow create: if isOwner(userId)
+          && isValidId(userId)
+          && isValidId(artifactId)
+          && isValidArtifactKeysOnCreate(incoming())
+          && isValidFileArtifact(incoming())
+          && incoming().ownerId == userId
+          && incoming().status == 'active'
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+
+        allow update: if isOwner(userId)
+          && isValidId(userId)
+          && isValidId(artifactId)
+          && isValidFileArtifact(incoming())
+          && existing().status != 'deleted'
+          && incoming().ownerId == existing().ownerId
+          && incoming().organizationId == existing().organizationId
+          && incoming().storagePath == existing().storagePath
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            (incoming().diff(existing()).affectedKeys().hasOnly(['fileName', 'category', 'updatedAt'])) ||
+            (incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']))
+          );
+
+        allow delete: if isOwner(userId)
+          && isValidId(userId)
+          && isValidId(artifactId)
+          && existing().ownerId == request.auth.uid;
+      }
+    }
+  }
+}

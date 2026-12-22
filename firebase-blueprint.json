@@ -1,0 +1,140 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private Firebase-authenticated user profile record for linking cloud storage artifacts.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID owning this profile."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Display name shown on uploaded artifacts."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 180,
+          "description": "Private verified email address (restricted to owner only)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated."
+        }
+      },
+      "required": ["userId", "displayName", "email", "createdAt", "updatedAt"]
+    },
+    "FileArtifact": {
+      "title": "FileArtifact",
+      "description": "Metadata for an uploaded file stored in Firebase Storage (decks, PDFs, banners, backups).",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the uploader."
+        },
+        "organizationId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "ANEXA organization workspace ID."
+        },
+        "hackathonId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Optional hackathon ID associated with the file."
+        },
+        "fileName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "Original sanitized file name."
+        },
+        "contentType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "MIME content type of the uploaded artifact."
+        },
+        "sizeBytes": {
+          "type": "number",
+          "description": "File size in bytes (bounded between 1 and 26214400)."
+        },
+        "storagePath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320,
+          "description": "Object path inside Firebase Storage."
+        },
+        "downloadUrl": {
+          "type": "string",
+          "format": "uri",
+          "maxLength": 1000,
+          "pattern": "^https://",
+          "description": "HTTPS download URL returned by Firebase Storage."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["submission_deck", "verification_pdf", "banner", "avatar", "backup", "other"],
+          "description": "Artifact category."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "archived", "deleted"],
+          "description": "Lifecycle status of the artifact metadata."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when uploaded."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last modified."
+        }
+      },
+      "required": [
+        "ownerId",
+        "organizationId",
+        "fileName",
+        "contentType",
+        "sizeBytes",
+        "storagePath",
+        "downloadUrl",
+        "category",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private owner-only Firebase profile record (contains PII email)."
+    },
+    "/users/{userId}/artifacts/{artifactId}": {
+      "schema": { "$ref": "#/entities/FileArtifact" },
+      "description": "Owner-scoped metadata for files uploaded to Firebase Storage."
+    }
+  }
+}
