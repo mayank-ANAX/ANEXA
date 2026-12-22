@@ -279,6 +279,7 @@ export function PublicHeader({
   onNavigate: (next: PublicPage) => void;
 }) {
   const { isAuthenticated } = useAuth();
+  const { theme, toggleTheme } = useTheme();
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const links: { id: PublicPage; label: string }[] = [
@@ -332,8 +333,22 @@ export function PublicHeader({
           })}
         </nav>
 
-        {/* Zone 3: Single Primary Action + Mobile Menu Trigger */}
+        {/* Zone 3: Theme Toggle + Single Primary Action + Mobile Menu Trigger */}
         <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+            title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+            className="inline-flex items-center justify-center w-9 h-9 md:w-auto md:h-auto md:gap-1.5 md:px-3 md:py-1.5 rounded-xl glass-subtle text-xs font-medium text-[#0F172A] dark:text-[#F1F5F9] hover:border-[#3B82F6]/50 transition-all whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
+          >
+            {theme === 'dark' ? (
+              <Sun className="w-4 h-4 text-[#FBBF24]" aria-hidden="true" />
+            ) : (
+              <Moon className="w-4 h-4 text-[#2563EB]" aria-hidden="true" />
+            )}
+            <span className="hidden md:inline">{theme === 'dark' ? 'Light' : 'Dark'}</span>
+          </button>
           <div className="hidden md:block">
             <Button variant="primary" size="sm" onClick={() => handleNav('login')}>
               {isAuthenticated ? 'Open Workspace' : 'Login'}
