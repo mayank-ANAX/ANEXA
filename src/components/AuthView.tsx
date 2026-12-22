@@ -1,11 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import {
-  ArrowRight,
   Building2,
   Calendar,
   Code2,
   Gavel,
-  GraduationCap,
   Handshake,
   Moon,
   Shield,
@@ -16,7 +14,7 @@ import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import { useToast } from '../context/ToastContext';
 import { apiRequest } from '../lib/api';
-import type { DemoAccount, Role } from '../types';
+import type { Role } from '../types';
 import { Button, Input, Modal, Select, Surface } from './ui';
 
 interface RoleOption {
@@ -98,13 +96,12 @@ export function LoginGateway({
   onExplorePublic: () => void;
   onVerifyCertificate: () => void;
 }) {
-  const { login, register, demoLogin } = useAuth();
+  const { login, register } = useAuth();
   const { theme, toggleTheme } = useTheme();
   const { notify } = useToast();
 
   const [selectedRole, setSelectedRole] = useState<Role>('org_owner');
   const [mode, setMode] = useState<'login' | 'register'>(initialMode);
-  const [demoAccounts, setDemoAccounts] = useState<DemoAccount[]>([]);
   const [busy, setBusy] = useState(false);
 
   const [email, setEmail] = useState('');
@@ -119,19 +116,7 @@ export function LoginGateway({
   const [recoveryMessage, setRecoveryMessage] = useState('');
   const [recoveryError, setRecoveryError] = useState('');
 
-  useEffect(() => {
-    apiRequest<{ accounts: DemoAccount[] }>('/auth/demo-accounts')
-      .then((res) => setDemoAccounts(res.accounts))
-      .catch(() => {});
-  }, []);
-
   const activeOption = ROLE_OPTIONS.find((r) => r.role === selectedRole) || ROLE_OPTIONS[0];
-  const matchedDemoAccount = demoAccounts.find((a) => a.role === selectedRole);
-  const mentorDemoAccount =
-    selectedRole === 'participant'
-      ? demoAccounts.find((a) => a.id !== matchedDemoAccount?.id && (a.role === 'mentor' || a.hasMentor))
-      : undefined;
-
   const isInviteOnlyRole = ['super_admin', 'org_admin', 'organizer', 'judge'].includes(selectedRole);
 
   const handleSelectRole = (role: Role) => {
@@ -139,29 +124,6 @@ export function LoginGateway({
     setError('');
     if (['super_admin', 'org_admin', 'organizer', 'judge'].includes(role) && mode === 'register') {
       setMode('login');
-    }
-  };
-
-  const handleQuickEnter = async (accountOverride?: DemoAccount) => {
-    const target = accountOverride || matchedDemoAccount;
-    if (!target) {
-      setError('Workspace account is loading. Please try again.');
-      return;
-    }
-    setError('');
-    setBusy(true);
-    try {
-      await demoLogin(target.id, target.organizationId);
-      notify(
-        `Signed in to ${activeOption.title} Portal`,
-        `${target.name} · ${target.organizationName}`,
-        'success'
-      );
-      onSuccess();
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Unable to enter portal.');
-    } finally {
-      setBusy(false);
     }
   };
 
@@ -306,52 +268,6 @@ export function LoginGateway({
               </h2>
             </div>
 
-            {/* Direct Demo Workspace Entry */}
-            {matchedDemoAccount && (
-              <div className="p-4 rounded-xl glass-subtle space-y-3">
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-xl glass-btn-primary text-white text-xs font-semibold flex items-center justify-center shrink-0">
-                    {matchedDemoAccount.avatarInitials}
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-sm font-semibold text-[#0F172A] dark:text-[#F8FAFC] truncate">
-                      {matchedDemoAccount.name}
-                    </p>
-                    <p className="text-xs text-[#475569] dark:text-[#94A3B8] truncate">
-                      {matchedDemoAccount.organizationName}
-                    </p>
-                  </div>
-                </div>
-                <Button
-                  variant="primary"
-                  className="w-full"
-                  disabled={busy}
-                  onClick={() => void handleQuickEnter()}
-                >
-                  {busy ? 'Opening portal...' : `Enter ${activeOption.title} Portal`}
-                  <ArrowRight className="w-4 h-4" />
-                </Button>
-                {mentorDemoAccount && (
-                  <Button
-                    variant="secondary"
-                    size="sm"
-                    className="w-full"
-                    disabled={busy}
-                    onClick={() => void handleQuickEnter(mentorDemoAccount)}
-                  >
-                    <GraduationCap className="w-3.5 h-3.5" />
-                    Try as Assigned Mentor ({mentorDemoAccount.name.split(' ')[0]})
-                  </Button>
-                )}
-              </div>
-            )}
-
-            <div className="flex items-center gap-3 text-[11px] text-[#475569] dark:text-[#94A3B8]">
-              <span className="h-px flex-1 bg-[#0F172A]/10 dark:bg-white/12" />
-              <span>or use credentials</span>
-              <span className="h-px flex-1 bg-[#0F172A]/10 dark:bg-white/12" />
-            </div>
-
             <form onSubmit={handleFormSubmit} className="space-y-3.5">
               {mode === 'register' && (
                 <>
@@ -392,7 +308,7 @@ export function LoginGateway({
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder={matchedDemoAccount?.email || 'name@organization.edu'}
+                placeholder="name@organization.edu"
               />
               <Input
                 label="Password"
@@ -408,7 +324,7 @@ export function LoginGateway({
                 <p className="text-xs text-[#DC2626] dark:text-[#FCA5A5]">{error}</p>
               )}
 
-              <Button type="submit" variant="secondary" className="w-full" disabled={busy}>
+              <Button type="submit" variant="primary" className="w-full" disabled={busy}>
                 {mode === 'login' ? `Sign In as ${activeOption.title}` : `Create ${activeOption.title} Account`}
               </Button>
               {mode === 'login' && (

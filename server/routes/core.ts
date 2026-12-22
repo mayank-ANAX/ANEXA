@@ -45,97 +45,12 @@ const ROLE_ORDER: Role[] = [
 ];
 
 coreRouter.get('/auth/demo-accounts', (_req, res) => {
-  const accounts = db.data.users
-    .filter((u) => u.isDemo)
-    .map((u) => {
-      const memberships = getUserMemberships(u.id);
-      const primary = memberships[0];
-      const hasMentor = db.data.mentors.some(
-        (m) => m.userId === u.id && m.status !== 'inactive'
-      );
-      const hasTeamLeader = db.data.teams.some((t) => t.leaderId === u.id);
-      return {
-        id: u.id,
-        name: u.name,
-        email: u.email,
-        headline: u.headline,
-        avatarInitials: u.avatarInitials,
-        role: (primary?.role || 'participant') as Role,
-        organizationId: primary?.organizationId || 'org_horizon',
-        organizationName: primary?.organization?.name || 'Horizon Institute of Technology',
-        hasMentor,
-        hasTeamLeader,
-      };
-    })
-    .sort((a, b) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(b.role));
-  res.json({ accounts });
+  res.json({ accounts: [] });
 });
 
-coreRouter.post('/auth/demo-login', authLimiter, (req, res) => {
-  const parsed = z.object({ userId: z.string().min(1), organizationId: z.string().optional() }).safeParse(req.body);
-  if (!parsed.success) {
-    res.status(400).json({ error: 'Invalid demo login request.' });
-    return;
-  }
-  const user = db.data.users.find((u) => u.id === parsed.data.userId && u.isDemo);
-  if (!user) {
-    res.status(404).json({ error: 'Demo account not found.' });
-    return;
-  }
-  if (user.suspended) {
-    res.status(403).json({ error: 'This account has been suspended by a platform administrator.' });
-    return;
-  }
-  const memberships = getUserMemberships(user.id);
-  const chosen =
-    (parsed.data.organizationId
-      ? memberships.find((m) => m?.organizationId === parsed.data.organizationId)
-      : memberships[0]) || memberships[0];
-  if (!chosen) {
-    res.status(403).json({ error: 'No active organization membership found.' });
-    return;
-  }
-  const now = new Date().toISOString();
-  const sid = `sess_${crypto.randomUUID().slice(0, 8)}`;
-  db.data.securitySessions.unshift({
-    id: sid,
-    userId: user.id,
-    userName: user.name,
-    userEmail: user.email,
-    organizationId: chosen.organizationId,
-    role: chosen.role,
-    ipAddress: req.ip || '127.0.0.1',
-    userAgent: String(req.headers['user-agent'] || 'Browser').slice(0, 120),
-    status: 'active',
-    createdAt: now,
-    lastSeenAt: now,
-  });
-  if (db.data.securitySessions.length > 100) db.data.securitySessions = db.data.securitySessions.slice(0, 100);
-  db.data.loginEvents.unshift({
-    id: `log_${crypto.randomUUID().slice(0, 8)}`,
-    userId: user.id,
-    email: user.email,
-    status: 'success',
-    ipAddress: req.ip || '127.0.0.1',
-    userAgent: String(req.headers['user-agent'] || 'Browser').slice(0, 120),
-    createdAt: now,
-  });
-  user.lastLoginAt = now;
-  db.scheduleSave();
-
-  const token = signToken({
-    sub: user.id,
-    email: user.email,
-    orgId: chosen.organizationId,
-    role: chosen.role,
-    sid,
-  });
-  res.json({
-    token,
-    user: toSafeUser(user),
-    activeOrganization: chosen.organization,
-    activeRole: chosen.role,
-    memberships,
+coreRouter.post('/auth/demo-login', authLimiter, (_req, res) => {
+  res.status(403).json({
+    error: 'Direct one-click demo login is disabled. Please sign in manually with your email and password.',
   });
 });
 

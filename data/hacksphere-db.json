@@ -120,9 +120,9 @@
     {
       "id": "usr_super",
       "name": "Claire Bennett",
-      "email": "claire.bennett@hacksphere.app",
-      "passwordHash": "55ef9afbb3b0940971594474ab1be0316b721254613b6db090cb48b0c0e904547982a39ce33e7926bb26cf15deac9c0a51e16982332ea33aac0dc165382820de",
-      "salt": "d56588b01da24681b750c06532aa5d83",
+      "email": "super@anexa.app",
+      "passwordHash": "1cce1da5a29c2dc1ef07840cf7ce3e44219c6715deedf67b519e2ff28143eba10b1d488905160b9d975822bb7e3c757ffc2cb2c39185789d95c6d3789c077647",
+      "salt": "a182da6b5f23f8e42422bc3471258ec4",
       "avatarInitials": "CB",
       "headline": "Platform Operations Lead",
       "skills": [
@@ -150,14 +150,14 @@
       "createdAt": "2026-08-23T13:17:40.311Z",
       "verified": true,
       "mfaEnabled": true,
-      "lastLoginAt": "2026-12-22T18:38:51.376Z"
+      "lastLoginAt": "2026-12-22T19:43:02.841Z"
     },
     {
       "id": "usr_org_horizon",
       "name": "Arjun Mehta",
-      "email": "arjun.mehta@horizon.edu",
-      "passwordHash": "51b6749307788a77d939df2aab9016380eb232ac3c1e971bdda5aac91273dda6757e120227ef6f4f2779f2585dbaa1148e5114edddb5c26bba65e8f476b456ac",
-      "salt": "79fa13cfda4b6c4e71f52837033ad9ab",
+      "email": "owner@anexa.app",
+      "passwordHash": "55d79a47f262565fab44595c009bae652b0c404d42297b78e1fd434ee65c4e720dd700b57154cb788b73a320cca10f92cecfc8718d79b06ca565eabf1912db81",
+      "salt": "cbed9cdd5976a32dc5422dc2ce8493da",
       "avatarInitials": "AM",
       "headline": "Faculty Director of Innovation Events",
       "skills": [
@@ -186,7 +186,7 @@
       "createdAt": "2026-09-12T13:17:40.311Z",
       "verified": true,
       "mfaEnabled": true,
-      "lastLoginAt": "2026-12-22T15:16:12.728Z",
+      "lastLoginAt": "2026-12-22T19:43:02.894Z",
       "preferences": {
         "theme": "dark",
         "accentColor": "teal",
@@ -202,9 +202,9 @@
     {
       "id": "usr_participant_1",
       "name": "Maya Patel",
-      "email": "maya.patel@horizon.edu",
-      "passwordHash": "5cedf3c1cb1251721774dd29df0e2ade297b5158af42ea2b157571e7b6cda064c6888141ebbc5a41969f3c0f8378dd2e6ed42dea70868176f0bd8b7335f6d5e6",
-      "salt": "2306ade4de39ce13ca82e73aa0918a26",
+      "email": "lead@anexa.app",
+      "passwordHash": "76132b1f6842cfa4b36b530c87f50ed828d1503bc10ee9f2b4eefade0647ae14e1a73dfaa12f0e92ea82d04b038675961d72ea6cefe5f0e99601d978063d7ccf",
+      "salt": "99d2dbad0be349da232e7a5b7c6ebd22",
       "avatarInitials": "MP",
       "headline": "Senior CS Undergraduate · Full-Stack & Distributed Systems",
       "skills": [
@@ -244,14 +244,14 @@
       "portfolioUrl": "https://mayapatel.dev",
       "linkedinUrl": "https://linkedin.com/in/mayapatel-dev",
       "lastAccessedHackathonId": "hk_horizon_ai",
-      "lastLoginAt": "2026-12-21T16:03:51.968Z"
+      "lastLoginAt": "2026-12-22T19:43:03.089Z"
     },
     {
       "id": "usr_participant_2",
       "name": "Daniel Okafor",
-      "email": "daniel.okafor@horizon.edu",
-      "passwordHash": "9a3460e06dd98ddfa792725d3e1cc3127f24406953c9c892b7ebf7ac2a81b201f64afa4d2472d76acf71ca5f3d07df442721b623c20a326f7ca5914a328917ea",
-      "salt": "1150e5417bb3146094f52111864e217e",
+      "email": "user@anexa.app",
+      "passwordHash": "b8dd33b83e2e4a8d3848824c288dac4ac056f6479d9c9207d47c5904673f76aac0cba74fbd764cdf98f9b682788fe7874cf0a1c1b29a6dad95160911a7317e6d",
+      "salt": "dce18e65cc1e635eefefee76cfb3999a",
       "avatarInitials": "DO",
       "headline": "ML Research Assistant · Computer Vision & NLP",
       "skills": [
@@ -288,7 +288,7 @@
       "graduationYear": "2026",
       "githubUrl": "https://github.com/danielokafor-ml",
       "lastAccessedHackathonId": "hk_horizon_ai",
-      "lastLoginAt": "2026-12-21T15:00:36.726Z"
+      "lastLoginAt": "2026-12-22T19:43:03.041Z"
     },
     {
       "id": "usr_participant_3",
@@ -337,9 +337,9 @@
     {
       "id": "usr_judge_1",
       "name": "Dr. Hannah Lindqvist",
-      "email": "h.lindqvist@horizon.edu",
-      "passwordHash": "51694ca58ad78784c0ccdd8654755cbfa4932d96920e562095abcc15d45506d7aa16c7131f2517d60149651abbbe0e701884a4e3dd4b83a25dbad6e552f22010",
-      "salt": "c15c105cb7462c899fbb84a92afe1682",
+      "email": "judge@anexa.app",
+      "passwordHash": "05993724a96a86b30f52f337d72b65917036cc841d1e0bb8fc7edd514f7a9a09d304c12e07f85f3d23e5ebda2e2d8f8cf7e7255a4b8e5c181c314109b28bbab4",
+      "salt": "d0155a1f089b67fa6d423d31d4a6abc2",
       "avatarInitials": "HL",
       "headline": "Associate Professor of Machine Learning",
       "skills": [
@@ -367,14 +367,14 @@
       "createdAt": "2026-10-02T13:17:40.311Z",
       "verified": true,
       "mfaEnabled": false,
-      "lastLoginAt": "2026-12-21T15:50:21.168Z"
+      "lastLoginAt": "2026-12-22T19:43:03.198Z"
     },
     {
       "id": "usr_mentor_1",
       "name": "Marcus Chen",
-      "email": "marcus.chen@horizon.edu",
-      "passwordHash": "47ac0564c3aef5cf49b508451baa7d91860c90c2eb050f8cc22cdd815a0c5e0b5f182aee6c6be45a2b788484a427c60e45683c6be69efe6a670146415a4d91cb",
-      "salt": "1565fe1d1a3272983d25d8d4c8a105c2",
+      "email": "mentor@anexa.app",
+      "passwordHash": "c12333492754954dda9199f14bf2c73ef1beda7096426dd46fe1a5ea79fb89c299be06541e8ced513540c43bb79141467de26061be48dc2e963578f4138b09b3",
+      "salt": "7171515a19d5a083da41ef1b4270bb28",
       "avatarInitials": "MC",
       "headline": "Principal Infrastructure Engineer",
       "skills": [
@@ -405,7 +405,7 @@
       "createdAt": "2026-10-07T13:17:40.311Z",
       "verified": true,
       "mfaEnabled": false,
-      "lastLoginAt": "2026-12-21T15:00:36.673Z"
+      "lastLoginAt": "2026-12-22T19:43:03.141Z"
     },
     {
       "id": "usr_org_apex",
@@ -445,9 +445,9 @@
     {
       "id": "usr_org_admin",
       "name": "Priya Nair",
-      "email": "priya.nair@horizon.edu",
-      "passwordHash": "1f130ee6dbcd2f81bc63ebeedb7f4bd4c4f14573ff679d9fb8eda59e7722450e167e7df81f584fa85860832deff9968f4f3493bc48c13dd1aee7eef86f04802e",
-      "salt": "d199c54c9c5b97de8aa604f4bddd8516",
+      "email": "admin@anexa.app",
+      "passwordHash": "4e323202030b632f79963fa179f49ebf3709365bd8f01367b9e5a5380d790595efb4d688c5e24eae3a00d3cd4d217160fc97111efbc8e25bccdc6d346dcaf5be",
+      "salt": "d918a660cca1e084b528cd51a493c27e",
       "avatarInitials": "PN",
       "headline": "Associate Director & Workspace Administrator",
       "skills": [
@@ -475,14 +475,14 @@
       "createdAt": "2026-10-12T13:17:40.311Z",
       "verified": true,
       "mfaEnabled": false,
-      "lastLoginAt": "2026-12-21T14:05:22.553Z"
+      "lastLoginAt": "2026-12-22T19:43:02.943Z"
     },
     {
       "id": "usr_organizer",
       "name": "Vikram Rao",
-      "email": "vikram.rao@horizon.edu",
-      "passwordHash": "614dc98d35114c71329ecf521e7a4f9cb6bcfa3d2e72a42a5dcbacaaf8a04d8b98bb5809b03513169c576ac6420c4463c02919804cdc9812c3207bb5cf21f6ad",
-      "salt": "19f3667ed5d8f1b976f8945cfe676e5d",
+      "email": "org@anexa.app",
+      "passwordHash": "782800b15c72ccc7a1d707b5aa9d396cee97563e9cba7bd2c217e43f91756f73f90894b44fb076396b830cfb29a37f2e4426791068a3c523bcabaccb272f5149",
+      "salt": "094cf000ae2ddeef4885c0b757888fb5",
       "avatarInitials": "VR",
       "headline": "Lead Event Organizer & Schedule Coordinator",
       "skills": [
@@ -510,14 +510,14 @@
       "createdAt": "2026-10-22T13:17:40.311Z",
       "verified": true,
       "mfaEnabled": false,
-      "lastLoginAt": "2026-12-21T15:28:25.721Z"
+      "lastLoginAt": "2026-12-22T19:43:02.992Z"
     },
     {
       "id": "usr_sponsor",
       "name": "Elena Vance",
-      "email": "elena.vance@northstarcloud.io",
-      "passwordHash": "cb4f178a2ef873185654e77a1bb6e619f44c0f624ae2399f76fbc96ba88f032d060aa42993aeb2c4c85a3db22546e2a4c34826bcae02ca65c2d13747520c1183",
-      "salt": "ab5b26ca0f933f1c69e1ccf741f83b72",
+      "email": "sponsor@anexa.app",
+      "passwordHash": "37620c8f9bc45f7376a33e768ecf8766f50fde7ee1130f5f35a1fb556f5dbf718c4210c79890c142eabace43c0eb259ea4ab3823d05fc159b888b3ae2d285140",
+      "salt": "d3182fe2f6e52f99fa2314ce4a3b7b1a",
       "avatarInitials": "EV",
       "headline": "Partner Lead, Northstar Cloud Ventures",
       "skills": [
@@ -545,7 +545,7 @@
       "createdAt": "2026-11-01T13:17:40.311Z",
       "verified": true,
       "mfaEnabled": false,
-      "lastLoginAt": "2026-12-22T15:16:12.774Z"
+      "lastLoginAt": "2026-12-22T19:43:03.252Z"
     },
     {
       "id": "usr_918a7158",
@@ -786,7 +786,7 @@
         {
           "userId": "usr_organizer",
           "userName": "Vikram Rao",
-          "userEmail": "vikram.rao@horizon.edu",
+          "userEmail": "org@anexa.app",
           "responsibilities": "Full day-to-day operational lead across rounds, submissions, judging, rooms, and logistics.",
           "permissions": [
             "full_event_manager"
@@ -822,7 +822,7 @@
         "leaderboardVisible": true,
         "mentorshipEnabled": true,
         "organizerContactName": "Vikram Rao",
-        "organizerContactEmail": "vikram.rao@horizon.edu"
+        "organizerContactEmail": "org@anexa.app"
       },
       "sponsorshipDiscoveryEnabled": true,
       "sponsorshipDeadline": "2026-12-27T16:00:38.027Z",
@@ -918,7 +918,7 @@
         {
           "userId": "usr_organizer",
           "userName": "Vikram Rao",
-          "userEmail": "vikram.rao@horizon.edu",
+          "userEmail": "org@anexa.app",
           "responsibilities": "Registration review, waitlists, and team formation oversight.",
           "permissions": [
             "registrations.view",
@@ -965,7 +965,7 @@
         "leaderboardVisible": false,
         "mentorshipEnabled": true,
         "organizerContactName": "Vikram Rao",
-        "organizerContactEmail": "vikram.rao@horizon.edu"
+        "organizerContactEmail": "org@anexa.app"
       },
       "sponsorshipDiscoveryEnabled": true,
       "sponsorshipDeadline": "2027-01-04T16:00:38.027Z",
@@ -1108,7 +1108,7 @@
       "hackathonId": "hk_horizon_ai",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "institution": "Horizon Institute",
       "trackPreference": "Healthcare Access",
       "status": "approved",
@@ -1121,7 +1121,7 @@
       "hackathonId": "hk_horizon_ai",
       "userId": "usr_participant_2",
       "userName": "Daniel Okafor",
-      "userEmail": "daniel.okafor@horizon.edu",
+      "userEmail": "user@anexa.app",
       "institution": "Horizon Institute",
       "trackPreference": "Applied AI",
       "status": "approved",
@@ -1147,7 +1147,7 @@
       "hackathonId": "hk_horizon_climate",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "institution": "Horizon Institute",
       "trackPreference": "Demand Forecasting",
       "status": "pending",
@@ -1159,7 +1159,7 @@
       "hackathonId": "hk_apex_fintech",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "institution": "Horizon Institute",
       "trackPreference": "Ledger Reliability",
       "status": "approved",
@@ -1311,7 +1311,7 @@
       "teamName": "CivicSignal Transit",
       "inviterId": "usr_participant_3",
       "inviteeId": "usr_participant_1",
-      "inviteeEmail": "maya.patel@horizon.edu",
+      "inviteeEmail": "lead@anexa.app",
       "message": "Would love your frontend systems help on our transit detour map!",
       "status": "pending",
       "createdAt": "2026-12-20T13:17:40.311Z"
@@ -1707,7 +1707,7 @@
       "organizationId": "org_horizon",
       "userId": "usr_judge_1",
       "name": "Dr. Hannah Lindqvist",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "title": "Associate Professor, Machine Learning",
       "expertise": [
         "Applied AI",
@@ -1746,7 +1746,7 @@
       "organizationId": "org_horizon",
       "userId": "usr_mentor_1",
       "name": "Marcus Chen",
-      "email": "marcus.chen@horizon.edu",
+      "email": "mentor@anexa.app",
       "title": "Principal Infrastructure Engineer",
       "expertise": [
         "Civic Infrastructure",
@@ -1763,7 +1763,7 @@
       "organizationId": "org_horizon",
       "userId": "usr_org_horizon",
       "name": "Arjun Mehta",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "title": "Faculty Director of Innovation Events",
       "expertise": [
         "Applied AI",
@@ -2083,7 +2083,7 @@
       "organizationId": "org_horizon",
       "userId": "usr_mentor_1",
       "name": "Marcus Chen",
-      "email": "marcus.chen@horizon.edu",
+      "email": "mentor@anexa.app",
       "title": "Principal Infrastructure Engineer",
       "organizationName": "Horizon Alumni Network",
       "expertise": [
@@ -2111,7 +2111,7 @@
       "organizationId": "org_horizon",
       "userId": "usr_judge_1",
       "name": "Dr. Hannah Lindqvist",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "title": "Associate Professor of Machine Learning",
       "organizationName": "Horizon Institute",
       "expertise": [
@@ -2135,7 +2135,7 @@
       "organizationId": "org_horizon",
       "userId": "usr_participant_2",
       "name": "Daniel Okafor",
-      "email": "daniel.okafor@horizon.edu",
+      "email": "user@anexa.app",
       "title": "RAG Systems Mentor",
       "organizationName": "Horizon Institute of Technology",
       "expertise": [
@@ -4176,7 +4176,7 @@
       "organizationId": "org_horizon",
       "userId": "usr_organizer",
       "requesterName": "Vikram Rao",
-      "requesterEmail": "vikram.rao@horizon.edu",
+      "requesterEmail": "org@anexa.app",
       "category": "event_complaint",
       "priority": "high",
       "status": "in_progress",
@@ -4291,10 +4291,244 @@
   ],
   "securitySessions": [
     {
+      "id": "sess_11e7895a",
+      "userId": "usr_sponsor",
+      "userName": "Elena Vance",
+      "userEmail": "sponsor@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "sponsor",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:03.252Z",
+      "lastSeenAt": "2026-12-22T19:43:03.252Z"
+    },
+    {
+      "id": "sess_7d555060",
+      "userId": "usr_judge_1",
+      "userName": "Dr. Hannah Lindqvist",
+      "userEmail": "judge@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "judge",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:03.198Z",
+      "lastSeenAt": "2026-12-22T19:43:03.198Z"
+    },
+    {
+      "id": "sess_41a80a81",
+      "userId": "usr_mentor_1",
+      "userName": "Marcus Chen",
+      "userEmail": "mentor@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "mentor",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:03.141Z",
+      "lastSeenAt": "2026-12-22T19:43:03.141Z"
+    },
+    {
+      "id": "sess_a80b7b59",
+      "userId": "usr_participant_1",
+      "userName": "Maya Patel",
+      "userEmail": "lead@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "team_leader",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:03.089Z",
+      "lastSeenAt": "2026-12-22T19:43:03.089Z"
+    },
+    {
+      "id": "sess_48e3f5ec",
+      "userId": "usr_participant_2",
+      "userName": "Daniel Okafor",
+      "userEmail": "user@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "participant",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:03.041Z",
+      "lastSeenAt": "2026-12-22T19:43:03.041Z"
+    },
+    {
+      "id": "sess_915346b7",
+      "userId": "usr_organizer",
+      "userName": "Vikram Rao",
+      "userEmail": "org@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "organizer",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:02.992Z",
+      "lastSeenAt": "2026-12-22T19:43:02.992Z"
+    },
+    {
+      "id": "sess_a8b2d671",
+      "userId": "usr_org_admin",
+      "userName": "Priya Nair",
+      "userEmail": "admin@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "org_admin",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:02.943Z",
+      "lastSeenAt": "2026-12-22T19:43:02.943Z"
+    },
+    {
+      "id": "sess_7781e028",
+      "userId": "usr_org_horizon",
+      "userName": "Arjun Mehta",
+      "userEmail": "owner@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "org_owner",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:02.894Z",
+      "lastSeenAt": "2026-12-22T19:43:02.894Z"
+    },
+    {
+      "id": "sess_5fe62c01",
+      "userId": "usr_super",
+      "userName": "Claire Bennett",
+      "userEmail": "super@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "super_admin",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:43:02.841Z",
+      "lastSeenAt": "2026-12-22T19:43:02.841Z"
+    },
+    {
+      "id": "sess_58ffc881",
+      "userId": "usr_sponsor",
+      "userName": "Elena Vance",
+      "userEmail": "sponsor@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "sponsor",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.800Z",
+      "lastSeenAt": "2026-12-22T19:40:25.800Z"
+    },
+    {
+      "id": "sess_643431ed",
+      "userId": "usr_judge_1",
+      "userName": "Dr. Hannah Lindqvist",
+      "userEmail": "judge@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "judge",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.753Z",
+      "lastSeenAt": "2026-12-22T19:40:25.753Z"
+    },
+    {
+      "id": "sess_491a106c",
+      "userId": "usr_mentor_1",
+      "userName": "Marcus Chen",
+      "userEmail": "mentor@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "mentor",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.698Z",
+      "lastSeenAt": "2026-12-22T19:40:25.698Z"
+    },
+    {
+      "id": "sess_33ecee7e",
+      "userId": "usr_participant_1",
+      "userName": "Maya Patel",
+      "userEmail": "lead@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "team_leader",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.647Z",
+      "lastSeenAt": "2026-12-22T19:40:25.647Z"
+    },
+    {
+      "id": "sess_3162aaf7",
+      "userId": "usr_participant_2",
+      "userName": "Daniel Okafor",
+      "userEmail": "user@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "participant",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.598Z",
+      "lastSeenAt": "2026-12-22T19:40:25.598Z"
+    },
+    {
+      "id": "sess_535efc02",
+      "userId": "usr_organizer",
+      "userName": "Vikram Rao",
+      "userEmail": "org@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "organizer",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.548Z",
+      "lastSeenAt": "2026-12-22T19:40:25.548Z"
+    },
+    {
+      "id": "sess_0dc408b6",
+      "userId": "usr_org_admin",
+      "userName": "Priya Nair",
+      "userEmail": "admin@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "org_admin",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.492Z",
+      "lastSeenAt": "2026-12-22T19:40:25.492Z"
+    },
+    {
+      "id": "sess_a9139b00",
+      "userId": "usr_org_horizon",
+      "userName": "Arjun Mehta",
+      "userEmail": "owner@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "org_owner",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.442Z",
+      "lastSeenAt": "2026-12-22T19:40:25.442Z"
+    },
+    {
+      "id": "sess_4e746dcb",
+      "userId": "usr_super",
+      "userName": "Claire Bennett",
+      "userEmail": "super@anexa.app",
+      "organizationId": "org_horizon",
+      "role": "super_admin",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "status": "active",
+      "createdAt": "2026-12-22T19:40:25.390Z",
+      "lastSeenAt": "2026-12-22T19:40:25.390Z"
+    },
+    {
       "id": "sess_6228c045",
       "userId": "usr_super",
       "userName": "Claire Bennett",
-      "userEmail": "claire.bennett@hacksphere.app",
+      "userEmail": "super@anexa.app",
       "organizationId": "org_horizon",
       "role": "super_admin",
       "ipAddress": "127.0.0.1",
@@ -4307,7 +4541,7 @@
       "id": "sess_0bf056e2",
       "userId": "usr_sponsor",
       "userName": "Elena Vance",
-      "userEmail": "elena.vance@northstarcloud.io",
+      "userEmail": "sponsor@anexa.app",
       "organizationId": "org_horizon",
       "role": "sponsor",
       "ipAddress": "127.0.0.1",
@@ -4320,7 +4554,7 @@
       "id": "sess_326120e6",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -4333,7 +4567,7 @@
       "id": "sess_229aa728",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -4346,7 +4580,7 @@
       "id": "sess_3ea255a3",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4359,7 +4593,7 @@
       "id": "sess_c4d8c131",
       "userId": "usr_sponsor",
       "userName": "Elena Vance",
-      "userEmail": "elena.vance@northstarcloud.io",
+      "userEmail": "sponsor@anexa.app",
       "organizationId": "org_horizon",
       "role": "sponsor",
       "ipAddress": "127.0.0.1",
@@ -4372,7 +4606,7 @@
       "id": "sess_8bcada3b",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4385,7 +4619,7 @@
       "id": "sess_aa454392",
       "userId": "usr_sponsor",
       "userName": "Elena Vance",
-      "userEmail": "elena.vance@northstarcloud.io",
+      "userEmail": "sponsor@anexa.app",
       "organizationId": "org_horizon",
       "role": "sponsor",
       "ipAddress": "127.0.0.1",
@@ -4398,7 +4632,7 @@
       "id": "sess_a976073b",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4411,7 +4645,7 @@
       "id": "sess_a0e13c6f",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4424,7 +4658,7 @@
       "id": "sess_a9b14d12",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4437,7 +4671,7 @@
       "id": "sess_b6f59a94",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4450,7 +4684,7 @@
       "id": "sess_b3781da9",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4463,7 +4697,7 @@
       "id": "sess_e22e1500",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4476,7 +4710,7 @@
       "id": "sess_295d1b4f",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4489,7 +4723,7 @@
       "id": "sess_ee0b0d59",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4502,7 +4736,7 @@
       "id": "sess_88fb359e",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4515,7 +4749,7 @@
       "id": "sess_c6d0e313",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4528,7 +4762,7 @@
       "id": "sess_28007645",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4541,7 +4775,7 @@
       "id": "sess_9510808f",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4554,7 +4788,7 @@
       "id": "sess_c4403857",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4567,7 +4801,7 @@
       "id": "sess_0ea1ff5a",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4580,7 +4814,7 @@
       "id": "sess_7bd87207",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4593,7 +4827,7 @@
       "id": "sess_c6ad4901",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4606,7 +4840,7 @@
       "id": "sess_11eb5ec5",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4619,7 +4853,7 @@
       "id": "sess_dcbf08a6",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4632,7 +4866,7 @@
       "id": "sess_b5c69037",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4645,7 +4879,7 @@
       "id": "sess_45aa66d6",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4658,7 +4892,7 @@
       "id": "sess_c26342f4",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4671,7 +4905,7 @@
       "id": "sess_fd5c1d0c",
       "userId": "usr_organizer",
       "userName": "Vikram Rao",
-      "userEmail": "vikram.rao@horizon.edu",
+      "userEmail": "org@anexa.app",
       "organizationId": "org_horizon",
       "role": "organizer",
       "ipAddress": "127.0.0.1",
@@ -4684,7 +4918,7 @@
       "id": "sess_b59d4a86",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4710,7 +4944,7 @@
       "id": "sess_278db9f5",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4723,7 +4957,7 @@
       "id": "sess_5aee8d66",
       "userId": "usr_organizer",
       "userName": "Vikram Rao",
-      "userEmail": "vikram.rao@horizon.edu",
+      "userEmail": "org@anexa.app",
       "organizationId": "org_horizon",
       "role": "organizer",
       "ipAddress": "127.0.0.1",
@@ -4736,7 +4970,7 @@
       "id": "sess_e10373a3",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4762,7 +4996,7 @@
       "id": "sess_e3aa9f4c",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4775,7 +5009,7 @@
       "id": "sess_d39ed2fd",
       "userId": "usr_organizer",
       "userName": "Vikram Rao",
-      "userEmail": "vikram.rao@horizon.edu",
+      "userEmail": "org@anexa.app",
       "organizationId": "org_horizon",
       "role": "organizer",
       "ipAddress": "127.0.0.1",
@@ -4788,7 +5022,7 @@
       "id": "sess_c5776c1b",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4814,7 +5048,7 @@
       "id": "sess_f3cd9984",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4827,7 +5061,7 @@
       "id": "sess_3e71fe30",
       "userId": "usr_organizer",
       "userName": "Vikram Rao",
-      "userEmail": "vikram.rao@horizon.edu",
+      "userEmail": "org@anexa.app",
       "organizationId": "org_horizon",
       "role": "organizer",
       "ipAddress": "127.0.0.1",
@@ -4840,7 +5074,7 @@
       "id": "sess_2d2ed568",
       "userId": "usr_judge_1",
       "userName": "Dr. Hannah Lindqvist",
-      "userEmail": "h.lindqvist@horizon.edu",
+      "userEmail": "judge@anexa.app",
       "organizationId": "org_horizon",
       "role": "judge",
       "ipAddress": "127.0.0.1",
@@ -4866,7 +5100,7 @@
       "id": "sess_69d41845",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4879,7 +5113,7 @@
       "id": "sess_7de93169",
       "userId": "usr_participant_2",
       "userName": "Daniel Okafor",
-      "userEmail": "daniel.okafor@horizon.edu",
+      "userEmail": "user@anexa.app",
       "organizationId": "org_horizon",
       "role": "participant",
       "ipAddress": "127.0.0.1",
@@ -4892,7 +5126,7 @@
       "id": "sess_f6393039",
       "userId": "usr_organizer",
       "userName": "Vikram Rao",
-      "userEmail": "vikram.rao@horizon.edu",
+      "userEmail": "org@anexa.app",
       "organizationId": "org_horizon",
       "role": "organizer",
       "ipAddress": "127.0.0.1",
@@ -4905,7 +5139,7 @@
       "id": "sess_ab347183",
       "userId": "usr_mentor_1",
       "userName": "Marcus Chen",
-      "userEmail": "marcus.chen@horizon.edu",
+      "userEmail": "mentor@anexa.app",
       "organizationId": "org_horizon",
       "role": "mentor",
       "ipAddress": "127.0.0.1",
@@ -4918,7 +5152,7 @@
       "id": "sess_81b9b134",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4931,7 +5165,7 @@
       "id": "sess_3bd5652f",
       "userId": "usr_participant_1",
       "userName": "Maya Patel",
-      "userEmail": "maya.patel@horizon.edu",
+      "userEmail": "lead@anexa.app",
       "organizationId": "org_horizon",
       "role": "team_leader",
       "ipAddress": "127.0.0.1",
@@ -4944,7 +5178,7 @@
       "id": "sess_e751bc89",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -4957,7 +5191,7 @@
       "id": "sess_c0e54dbe",
       "userId": "usr_organizer",
       "userName": "Vikram Rao",
-      "userEmail": "vikram.rao@horizon.edu",
+      "userEmail": "org@anexa.app",
       "organizationId": "org_horizon",
       "role": "organizer",
       "ipAddress": "127.0.0.1",
@@ -4970,7 +5204,7 @@
       "id": "sess_bb911f80",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -4983,7 +5217,7 @@
       "id": "sess_817d6c34",
       "userId": "usr_org_admin",
       "userName": "Priya Nair",
-      "userEmail": "priya.nair@horizon.edu",
+      "userEmail": "admin@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_admin",
       "ipAddress": "127.0.0.1",
@@ -4996,7 +5230,7 @@
       "id": "sess_e472df88",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -5009,7 +5243,7 @@
       "id": "sess_53947e19",
       "userId": "usr_org_admin",
       "userName": "Priya Nair",
-      "userEmail": "priya.nair@horizon.edu",
+      "userEmail": "admin@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_admin",
       "ipAddress": "127.0.0.1",
@@ -5035,7 +5269,7 @@
       "id": "sess_ee9e625d",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -5048,7 +5282,7 @@
       "id": "sess_49eca31c",
       "userId": "usr_org_admin",
       "userName": "Priya Nair",
-      "userEmail": "priya.nair@horizon.edu",
+      "userEmail": "admin@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_admin",
       "ipAddress": "127.0.0.1",
@@ -5074,7 +5308,7 @@
       "id": "sess_e7d0ca36",
       "userId": "usr_org_admin",
       "userName": "Priya Nair",
-      "userEmail": "priya.nair@horizon.edu",
+      "userEmail": "admin@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_admin",
       "ipAddress": "127.0.0.1",
@@ -5087,7 +5321,7 @@
       "id": "sess_c779e502",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -5100,7 +5334,7 @@
       "id": "sess_a2b61b72",
       "userId": "usr_super",
       "userName": "Claire Bennett",
-      "userEmail": "claire.bennett@hacksphere.app",
+      "userEmail": "super@anexa.app",
       "organizationId": "org_horizon",
       "role": "super_admin",
       "ipAddress": "127.0.0.1",
@@ -5113,7 +5347,7 @@
       "id": "sess_e35c48db",
       "userId": "usr_super",
       "userName": "Claire Bennett",
-      "userEmail": "claire.bennett@hacksphere.app",
+      "userEmail": "super@anexa.app",
       "organizationId": "org_horizon",
       "role": "super_admin",
       "ipAddress": "127.0.0.1",
@@ -5126,7 +5360,7 @@
       "id": "sess_1b056b68",
       "userId": "usr_super",
       "userName": "Claire Bennett",
-      "userEmail": "claire.bennett@hacksphere.app",
+      "userEmail": "super@anexa.app",
       "organizationId": "org_horizon",
       "role": "super_admin",
       "ipAddress": "127.0.0.1",
@@ -5139,7 +5373,7 @@
       "id": "sess_3ac84f18",
       "userId": "usr_org_horizon",
       "userName": "Arjun Mehta",
-      "userEmail": "arjun.mehta@horizon.edu",
+      "userEmail": "owner@anexa.app",
       "organizationId": "org_horizon",
       "role": "org_owner",
       "ipAddress": "127.0.0.1",
@@ -5151,9 +5385,171 @@
   ],
   "loginEvents": [
     {
+      "id": "log_23c3f854",
+      "userId": "usr_sponsor",
+      "email": "sponsor@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:03.252Z"
+    },
+    {
+      "id": "log_c338d9e5",
+      "userId": "usr_judge_1",
+      "email": "judge@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:03.198Z"
+    },
+    {
+      "id": "log_4cc2aa9d",
+      "userId": "usr_mentor_1",
+      "email": "mentor@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:03.141Z"
+    },
+    {
+      "id": "log_b220cb31",
+      "userId": "usr_participant_1",
+      "email": "lead@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:03.089Z"
+    },
+    {
+      "id": "log_9034d161",
+      "userId": "usr_participant_2",
+      "email": "user@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:03.041Z"
+    },
+    {
+      "id": "log_6bb6b40e",
+      "userId": "usr_organizer",
+      "email": "org@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:02.992Z"
+    },
+    {
+      "id": "log_d572160f",
+      "userId": "usr_org_admin",
+      "email": "admin@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:02.943Z"
+    },
+    {
+      "id": "log_866b232a",
+      "userId": "usr_org_horizon",
+      "email": "owner@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:02.894Z"
+    },
+    {
+      "id": "log_3e6eeb73",
+      "userId": "usr_super",
+      "email": "super@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:43:02.841Z"
+    },
+    {
+      "id": "log_35cd5b4d",
+      "userId": "usr_sponsor",
+      "email": "sponsor@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.800Z"
+    },
+    {
+      "id": "log_ddd41dfb",
+      "userId": "usr_judge_1",
+      "email": "judge@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.753Z"
+    },
+    {
+      "id": "log_b1840ec4",
+      "userId": "usr_mentor_1",
+      "email": "mentor@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.698Z"
+    },
+    {
+      "id": "log_2d471447",
+      "userId": "usr_participant_1",
+      "email": "lead@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.647Z"
+    },
+    {
+      "id": "log_61e1bd1d",
+      "userId": "usr_participant_2",
+      "email": "user@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.598Z"
+    },
+    {
+      "id": "log_7c79270d",
+      "userId": "usr_organizer",
+      "email": "org@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.548Z"
+    },
+    {
+      "id": "log_ada6f95e",
+      "userId": "usr_org_admin",
+      "email": "admin@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.492Z"
+    },
+    {
+      "id": "log_b9b0bcaf",
+      "userId": "usr_org_horizon",
+      "email": "owner@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.442Z"
+    },
+    {
+      "id": "log_09ea6abe",
+      "userId": "usr_super",
+      "email": "super@anexa.app",
+      "status": "success",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-22T19:40:25.390Z"
+    },
+    {
       "id": "log_521a56ca",
       "userId": "usr_super",
-      "email": "claire.bennett@hacksphere.app",
+      "email": "super@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5162,7 +5558,7 @@
     {
       "id": "log_a4696f5c",
       "userId": "usr_sponsor",
-      "email": "elena.vance@northstarcloud.io",
+      "email": "sponsor@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5171,7 +5567,7 @@
     {
       "id": "log_cb3f6ed2",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5180,7 +5576,7 @@
     {
       "id": "log_22211c7e",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5189,7 +5585,7 @@
     {
       "id": "log_0f0db381",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5198,7 +5594,7 @@
     {
       "id": "log_9d660427",
       "userId": "usr_sponsor",
-      "email": "elena.vance@northstarcloud.io",
+      "email": "sponsor@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5207,7 +5603,7 @@
     {
       "id": "log_47564597",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5216,7 +5612,7 @@
     {
       "id": "log_c32a998b",
       "userId": "usr_sponsor",
-      "email": "elena.vance@northstarcloud.io",
+      "email": "sponsor@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5225,7 +5621,7 @@
     {
       "id": "log_237010aa",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5234,7 +5630,7 @@
     {
       "id": "log_f1514178",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5243,7 +5639,7 @@
     {
       "id": "log_d9e52159",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5252,7 +5648,7 @@
     {
       "id": "log_27302206",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5261,7 +5657,7 @@
     {
       "id": "log_c40484a7",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5270,7 +5666,7 @@
     {
       "id": "log_aa974051",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5279,7 +5675,7 @@
     {
       "id": "log_019aa5e7",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5288,7 +5684,7 @@
     {
       "id": "log_2b8bb2e1",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5297,7 +5693,7 @@
     {
       "id": "log_e213f2f5",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5306,7 +5702,7 @@
     {
       "id": "log_eda07146",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5315,7 +5711,7 @@
     {
       "id": "log_de2798ae",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5324,7 +5720,7 @@
     {
       "id": "log_0c2314df",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5333,7 +5729,7 @@
     {
       "id": "log_ba8b1bd5",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5342,7 +5738,7 @@
     {
       "id": "log_6c81a5a6",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5351,7 +5747,7 @@
     {
       "id": "log_24b03fd4",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5360,7 +5756,7 @@
     {
       "id": "log_aabc8416",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5369,7 +5765,7 @@
     {
       "id": "log_521a716f",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5378,7 +5774,7 @@
     {
       "id": "log_157a5a57",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5387,7 +5783,7 @@
     {
       "id": "log_248f7173",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5396,7 +5792,7 @@
     {
       "id": "log_729609aa",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5405,7 +5801,7 @@
     {
       "id": "log_cd07bae0",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5414,7 +5810,7 @@
     {
       "id": "log_4f1bbe21",
       "userId": "usr_organizer",
-      "email": "vikram.rao@horizon.edu",
+      "email": "org@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5423,7 +5819,7 @@
     {
       "id": "log_a6eaa4c4",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5441,7 +5837,7 @@
     {
       "id": "log_2d5f9aa8",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5450,7 +5846,7 @@
     {
       "id": "log_f4118b83",
       "userId": "usr_organizer",
-      "email": "vikram.rao@horizon.edu",
+      "email": "org@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5459,7 +5855,7 @@
     {
       "id": "log_1e0c4116",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5477,7 +5873,7 @@
     {
       "id": "log_aed5ccd5",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5486,7 +5882,7 @@
     {
       "id": "log_403e2866",
       "userId": "usr_organizer",
-      "email": "vikram.rao@horizon.edu",
+      "email": "org@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5495,7 +5891,7 @@
     {
       "id": "log_b1bd7b74",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5513,7 +5909,7 @@
     {
       "id": "log_f1925f65",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5522,7 +5918,7 @@
     {
       "id": "log_5a9237ee",
       "userId": "usr_organizer",
-      "email": "vikram.rao@horizon.edu",
+      "email": "org@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5531,7 +5927,7 @@
     {
       "id": "log_903f99e8",
       "userId": "usr_judge_1",
-      "email": "h.lindqvist@horizon.edu",
+      "email": "judge@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5549,7 +5945,7 @@
     {
       "id": "log_0c810e3c",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5558,7 +5954,7 @@
     {
       "id": "log_34fc63a5",
       "userId": "usr_participant_2",
-      "email": "daniel.okafor@horizon.edu",
+      "email": "user@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5567,7 +5963,7 @@
     {
       "id": "log_e672848f",
       "userId": "usr_organizer",
-      "email": "vikram.rao@horizon.edu",
+      "email": "org@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5576,7 +5972,7 @@
     {
       "id": "log_b41e7bf8",
       "userId": "usr_mentor_1",
-      "email": "marcus.chen@horizon.edu",
+      "email": "mentor@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5585,7 +5981,7 @@
     {
       "id": "log_b682a6db",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5594,7 +5990,7 @@
     {
       "id": "log_7bea32f6",
       "userId": "usr_participant_1",
-      "email": "maya.patel@horizon.edu",
+      "email": "lead@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5603,7 +5999,7 @@
     {
       "id": "log_90d05fd2",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5612,7 +6008,7 @@
     {
       "id": "log_be0f4cba",
       "userId": "usr_organizer",
-      "email": "vikram.rao@horizon.edu",
+      "email": "org@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5621,7 +6017,7 @@
     {
       "id": "log_5f076987",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5630,7 +6026,7 @@
     {
       "id": "log_02a5233e",
       "userId": "usr_org_admin",
-      "email": "priya.nair@horizon.edu",
+      "email": "admin@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5639,7 +6035,7 @@
     {
       "id": "log_b905f8b8",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5648,7 +6044,7 @@
     {
       "id": "log_8aa112fc",
       "userId": "usr_org_admin",
-      "email": "priya.nair@horizon.edu",
+      "email": "admin@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5666,7 +6062,7 @@
     {
       "id": "log_71de6d51",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5675,7 +6071,7 @@
     {
       "id": "log_04b8543d",
       "userId": "usr_org_admin",
-      "email": "priya.nair@horizon.edu",
+      "email": "admin@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5693,7 +6089,7 @@
     {
       "id": "log_e40126a8",
       "userId": "usr_org_admin",
-      "email": "priya.nair@horizon.edu",
+      "email": "admin@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5702,7 +6098,7 @@
     {
       "id": "log_584b8397",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5721,7 +6117,7 @@
     {
       "id": "log_c7eb60fb",
       "userId": "usr_org_admin",
-      "email": "priya.nair@horizon.edu",
+      "email": "admin@anexa.app",
       "status": "failed",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5731,7 +6127,7 @@
     {
       "id": "log_05a1196e",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "failed",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5741,7 +6137,7 @@
     {
       "id": "log_c6f2463b",
       "userId": "usr_super",
-      "email": "claire.bennett@hacksphere.app",
+      "email": "super@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5750,7 +6146,7 @@
     {
       "id": "log_7aace6fa",
       "userId": "usr_super",
-      "email": "claire.bennett@hacksphere.app",
+      "email": "super@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5759,7 +6155,7 @@
     {
       "id": "log_8e5d9481",
       "userId": "usr_super",
-      "email": "claire.bennett@hacksphere.app",
+      "email": "super@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5768,7 +6164,7 @@
     {
       "id": "log_da6c6180",
       "userId": "usr_org_horizon",
-      "email": "arjun.mehta@horizon.edu",
+      "email": "owner@anexa.app",
       "status": "success",
       "ipAddress": "127.0.0.1",
       "userAgent": "node",
@@ -5777,7 +6173,7 @@
     {
       "id": "log_seed_1",
       "userId": "usr_super",
-      "email": "claire.bennett@hacksphere.app",
+      "email": "super@anexa.app",
       "status": "success",
       "ipAddress": "10.0.14.22",
       "userAgent": "Chrome / macOS",
@@ -5798,7 +6194,7 @@
       "id": "dr_seed_1",
       "type": "export",
       "userId": "usr_participant_2",
-      "userEmail": "daniel.okafor@horizon.edu",
+      "userEmail": "user@anexa.app",
       "status": "pending",
       "note": "Requested portable archive of hackathon submissions and certificates.",
       "createdAt": "2026-12-19T13:28:31.904Z",
@@ -5818,6 +6214,174 @@
     }
   ],
   "apiLogs": [
+    {
+      "id": "api_1797968583296_m4u1",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 45,
+      "createdAt": "2026-12-22T19:43:03.296Z"
+    },
+    {
+      "id": "api_1797968583247_3yxd",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 49,
+      "createdAt": "2026-12-22T19:43:03.247Z"
+    },
+    {
+      "id": "api_1797968583191_h2oy",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 50,
+      "createdAt": "2026-12-22T19:43:03.191Z"
+    },
+    {
+      "id": "api_1797968583137_hhoz",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 48,
+      "createdAt": "2026-12-22T19:43:03.137Z"
+    },
+    {
+      "id": "api_1797968583085_fjlu",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 45,
+      "createdAt": "2026-12-22T19:43:03.085Z"
+    },
+    {
+      "id": "api_1797968583036_ctpg",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 45,
+      "createdAt": "2026-12-22T19:43:03.036Z"
+    },
+    {
+      "id": "api_1797968582987_dmwv",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 45,
+      "createdAt": "2026-12-22T19:43:02.987Z"
+    },
+    {
+      "id": "api_1797968582938_3ksz",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 46,
+      "createdAt": "2026-12-22T19:43:02.938Z"
+    },
+    {
+      "id": "api_1797968582886_51wm",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 49,
+      "createdAt": "2026-12-22T19:43:02.886Z"
+    },
+    {
+      "id": "api_1797968582828_mcje",
+      "method": "POST",
+      "path": "/auth/demo-login",
+      "statusCode": 403,
+      "durationMs": 5,
+      "createdAt": "2026-12-22T19:43:02.828Z"
+    },
+    {
+      "id": "api_1797968425848_bzb9",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 49,
+      "createdAt": "2026-12-22T19:40:25.848Z"
+    },
+    {
+      "id": "api_1797968425796_0c2z",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 44,
+      "createdAt": "2026-12-22T19:40:25.796Z"
+    },
+    {
+      "id": "api_1797968425747_werr",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 49,
+      "createdAt": "2026-12-22T19:40:25.747Z"
+    },
+    {
+      "id": "api_1797968425693_q8fm",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 47,
+      "createdAt": "2026-12-22T19:40:25.693Z"
+    },
+    {
+      "id": "api_1797968425643_640g",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 46,
+      "createdAt": "2026-12-22T19:40:25.643Z"
+    },
+    {
+      "id": "api_1797968425593_apys",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 46,
+      "createdAt": "2026-12-22T19:40:25.593Z"
+    },
+    {
+      "id": "api_1797968425543_gqi9",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 51,
+      "createdAt": "2026-12-22T19:40:25.543Z"
+    },
+    {
+      "id": "api_1797968425487_cty2",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 46,
+      "createdAt": "2026-12-22T19:40:25.487Z"
+    },
+    {
+      "id": "api_1797968425437_vtg9",
+      "method": "POST",
+      "path": "/auth/login",
+      "statusCode": 200,
+      "durationMs": 52,
+      "createdAt": "2026-12-22T19:40:25.437Z"
+    },
+    {
+      "id": "api_1797968425380_bkp7",
+      "method": "POST",
+      "path": "/auth/demo-login",
+      "statusCode": 403,
+      "durationMs": 1,
+      "createdAt": "2026-12-22T19:40:25.380Z"
+    },
+    {
+      "id": "api_1797968425351_0837",
+      "method": "GET",
+      "path": "/auth/demo-accounts",
+      "statusCode": 200,
+      "durationMs": 5,
+      "createdAt": "2026-12-22T19:40:25.351Z"
+    },
     {
       "id": "api_1797964731397_enp8",
       "method": "GET",
@@ -6849,174 +7413,6 @@
       "statusCode": 200,
       "durationMs": 1,
       "createdAt": "2026-12-21T15:43:38.694Z"
-    },
-    {
-      "id": "api_1797867818691_s4ey",
-      "method": "POST",
-      "path": "/judge/evaluations/ev_1/request-reopen",
-      "statusCode": 200,
-      "durationMs": 6,
-      "createdAt": "2026-12-21T15:43:38.691Z"
-    },
-    {
-      "id": "api_1797867818683_rrep",
-      "method": "POST",
-      "path": "/evaluations",
-      "statusCode": 409,
-      "durationMs": 4,
-      "createdAt": "2026-12-21T15:43:38.683Z"
-    },
-    {
-      "id": "api_1797867818676_n9bw",
-      "method": "POST",
-      "path": "/judge/evaluations",
-      "statusCode": 409,
-      "durationMs": 9,
-      "createdAt": "2026-12-21T15:43:38.676Z"
-    },
-    {
-      "id": "api_1797867818663_qi0i",
-      "method": "GET",
-      "path": "/judge/projects/tm_pulse",
-      "statusCode": 200,
-      "durationMs": 1,
-      "createdAt": "2026-12-21T15:43:38.663Z"
-    },
-    {
-      "id": "api_1797867818659_j2sf",
-      "method": "GET",
-      "path": "/judge/panels",
-      "statusCode": 403,
-      "durationMs": 2,
-      "createdAt": "2026-12-21T15:43:38.659Z"
-    },
-    {
-      "id": "api_1797867818655_e7g3",
-      "method": "GET",
-      "path": "/judge/dashboard",
-      "statusCode": 403,
-      "durationMs": 1,
-      "createdAt": "2026-12-21T15:43:38.655Z"
-    },
-    {
-      "id": "api_1797867818652_jsu4",
-      "method": "GET",
-      "path": "/judge/projects/tm_citecheck",
-      "statusCode": 403,
-      "durationMs": 1,
-      "createdAt": "2026-12-21T15:43:38.652Z"
-    },
-    {
-      "id": "api_1797867818649_wnyo",
-      "method": "GET",
-      "path": "/judge/dashboard",
-      "statusCode": 403,
-      "durationMs": 2,
-      "createdAt": "2026-12-21T15:43:38.649Z"
-    },
-    {
-      "id": "api_1797867818643_wen1",
-      "method": "GET",
-      "path": "/judge/hackathons",
-      "statusCode": 200,
-      "durationMs": 11,
-      "createdAt": "2026-12-21T15:43:38.643Z"
-    },
-    {
-      "id": "api_1797867818628_v9er",
-      "method": "GET",
-      "path": "/judge/dashboard",
-      "statusCode": 200,
-      "durationMs": 33,
-      "createdAt": "2026-12-21T15:43:38.628Z"
-    },
-    {
-      "id": "api_1797867818578_czmp",
-      "method": "POST",
-      "path": "/auth/demo-login",
-      "statusCode": 200,
-      "durationMs": 2,
-      "createdAt": "2026-12-21T15:43:38.578Z"
-    },
-    {
-      "id": "api_1797867818570_w1au",
-      "method": "POST",
-      "path": "/auth/demo-login",
-      "statusCode": 200,
-      "durationMs": 9,
-      "createdAt": "2026-12-21T15:43:38.570Z"
-    },
-    {
-      "id": "api_1797867818529_f8c2",
-      "method": "GET",
-      "path": "/auth/demo-accounts",
-      "statusCode": 200,
-      "durationMs": 7,
-      "createdAt": "2026-12-21T15:43:38.529Z"
-    },
-    {
-      "id": "api_1797867755128_zg8i",
-      "method": "POST",
-      "path": "/judge/presentations/mtg_1/timer",
-      "statusCode": 200,
-      "durationMs": 3,
-      "createdAt": "2026-12-21T15:42:35.128Z"
-    },
-    {
-      "id": "api_1797867755123_wciq",
-      "method": "POST",
-      "path": "/judge/presentations/mtg_1/timer",
-      "statusCode": 200,
-      "durationMs": 5,
-      "createdAt": "2026-12-21T15:42:35.123Z"
-    },
-    {
-      "id": "api_1797867755115_iz5s",
-      "method": "POST",
-      "path": "/judge/panels/tm_civic/messages",
-      "statusCode": 201,
-      "durationMs": 2,
-      "createdAt": "2026-12-21T15:42:35.115Z"
-    },
-    {
-      "id": "api_1797867755110_02l9",
-      "method": "GET",
-      "path": "/judge/panels",
-      "statusCode": 200,
-      "durationMs": 1,
-      "createdAt": "2026-12-21T15:42:35.110Z"
-    },
-    {
-      "id": "api_1797867755107_3rlv",
-      "method": "POST",
-      "path": "/judge/evaluations",
-      "statusCode": 200,
-      "durationMs": 2,
-      "createdAt": "2026-12-21T15:42:35.107Z"
-    },
-    {
-      "id": "api_1797867755103_4qua",
-      "method": "POST",
-      "path": "/judge/evaluations",
-      "statusCode": 400,
-      "durationMs": 4,
-      "createdAt": "2026-12-21T15:42:35.103Z"
-    },
-    {
-      "id": "api_1797867755097_znmw",
-      "method": "GET",
-      "path": "/judge/projects/tm_gridshift",
-      "statusCode": 200,
-      "durationMs": 2,
-      "createdAt": "2026-12-21T15:42:35.097Z"
-    },
-    {
-      "id": "api_1797867755093_ilc8",
-      "method": "POST",
-      "path": "/judge/evaluations/ev_1/request-reopen",
-      "statusCode": 200,
-      "durationMs": 4,
-      "createdAt": "2026-12-21T15:42:35.093Z"
     }
   ],
   "platformSettings": {
@@ -7434,7 +7830,7 @@
       "packageName": "Title Sponsor",
       "companyName": "Northstar Cloud Ventures",
       "contactName": "Elena Vance",
-      "contactEmail": "elena.vance@northstarcloud.io",
+      "contactEmail": "sponsor@anexa.app",
       "status": "confirmed",
       "proposedAmountInr": 1000000,
       "deliverables": [
@@ -7479,7 +7875,7 @@
       "agreementStatus": "signed",
       "agreementSignedAt": "2026-11-30T16:00:38.027Z",
       "assignedOrgContactName": "Priya Nair",
-      "assignedOrgContactEmail": "priya.nair@horizon.edu",
+      "assignedOrgContactEmail": "admin@anexa.app",
       "agreedBenefits": [
         "Co-branding on all event stages",
         "Dedicated keynote slot (15 min)",
@@ -7527,7 +7923,7 @@
       "companyId": "sco_sahyadri",
       "agreementStatus": "signed",
       "assignedOrgContactName": "Priya Nair",
-      "assignedOrgContactEmail": "priya.nair@horizon.edu"
+      "assignedOrgContactEmail": "admin@anexa.app"
     },
     {
       "id": "spn_3",
@@ -8422,7 +8818,7 @@
       "country": "India",
       "gstNumber": "29AABCN1234F1Z5",
       "contactName": "Elena Vance",
-      "contactEmail": "elena.vance@northstarcloud.io",
+      "contactEmail": "sponsor@anexa.app",
       "contactPhone": "+91 80 4120 9800",
       "preferredDomains": [
         "Applied AI",
@@ -8514,7 +8910,7 @@
       "companyId": "sco_northstar",
       "userId": "usr_sponsor",
       "name": "Elena Vance",
-      "email": "elena.vance@northstarcloud.io",
+      "email": "sponsor@anexa.app",
       "title": "Partner Lead",
       "role": "company_owner",
       "status": "active",
@@ -8620,7 +9016,7 @@
       "title": "API Verification Track Award",
       "companyName": "Northstar Cloud Ventures",
       "contactName": "Elena Vance",
-      "contactEmail": "elena.vance@northstarcloud.io",
+      "contactEmail": "sponsor@anexa.app",
       "proposedAmountInr": 180000,
       "objectives": "Support student builders building resilient cloud APIs and observability tooling.",
       "requestedBenefits": [
@@ -8660,7 +9056,7 @@
       "title": "Season 2026 Title Partnership — Applied AI Sprint",
       "companyName": "Northstar Cloud Ventures",
       "contactName": "Elena Vance",
-      "contactEmail": "elena.vance@northstarcloud.io",
+      "contactEmail": "sponsor@anexa.app",
       "proposedAmountInr": 1000000,
       "objectives": "Drive enterprise cloud adoption, host flagship keynote, and connect with consenting finalist AI engineers.",
       "requestedBenefits": [
@@ -8727,7 +9123,7 @@
       "title": "Clean Grid Track Co-Sponsor Proposal",
       "companyName": "Northstar Cloud Ventures",
       "contactName": "Elena Vance",
-      "contactEmail": "elena.vance@northstarcloud.io",
+      "contactEmail": "sponsor@anexa.app",
       "proposedAmountInr": 330000,
       "counterOfferAmountInr": 330000,
       "counterOfferNote": "We can include an extra climate-data workshop and newsletter banner at ₹3,30,000 (standard Gold is ₹3,50,000).",
@@ -8790,7 +9186,7 @@
       "title": "Payment Reliability Silver Partnership",
       "companyName": "Northstar Cloud Ventures",
       "contactName": "Elena Vance",
-      "contactEmail": "elena.vance@northstarcloud.io",
+      "contactEmail": "sponsor@anexa.app",
       "proposedAmountInr": 200000,
       "objectives": "Showcase low-latency observability tooling to payment systems engineers.",
       "requestedBenefits": [
@@ -8938,7 +9334,7 @@
       "category": "branding",
       "dueDate": "2026-12-13T16:00:38.027Z",
       "responsibleContactName": "Priya Nair",
-      "responsibleContactEmail": "priya.nair@horizon.edu",
+      "responsibleContactEmail": "admin@anexa.app",
       "status": "completed",
       "evidence": [
         {
@@ -8982,7 +9378,7 @@
       "category": "promotion",
       "dueDate": "2026-12-23T16:00:38.027Z",
       "responsibleContactName": "Priya Nair",
-      "responsibleContactEmail": "priya.nair@horizon.edu",
+      "responsibleContactEmail": "admin@anexa.app",
       "status": "completed",
       "evidence": [
         {
@@ -9033,7 +9429,7 @@
       "category": "talent",
       "dueDate": "2026-12-28T16:00:38.027Z",
       "responsibleContactName": "Priya Nair",
-      "responsibleContactEmail": "priya.nair@horizon.edu",
+      "responsibleContactEmail": "admin@anexa.app",
       "status": "in_progress",
       "evidence": [],
       "sponsorConfirmationStatus": "pending",
@@ -9061,7 +9457,7 @@
       "category": "stage",
       "dueDate": "2026-12-22T16:00:38.027Z",
       "responsibleContactName": "Priya Nair",
-      "responsibleContactEmail": "priya.nair@horizon.edu",
+      "responsibleContactEmail": "admin@anexa.app",
       "status": "pending",
       "evidence": [],
       "sponsorConfirmationStatus": "pending",

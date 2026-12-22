@@ -18,7 +18,6 @@ interface AuthContextValue {
     organizationName?: string;
     organizationType?: 'university' | 'college' | 'company' | 'independent';
   }) => Promise<void>;
-  demoLogin: (userId: string, organizationId?: string) => Promise<void>;
   switchOrganization: (organizationId: string) => Promise<void>;
   refreshProfile: () => Promise<void>;
   logout: () => void;
@@ -79,17 +78,6 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     [applySession]
   );
 
-  const demoLogin = useCallback(
-    async (userId: string, organizationId?: string) => {
-      const res = await apiRequest<AuthResponse>('/auth/demo-login', {
-        method: 'POST',
-        body: JSON.stringify({ userId, organizationId }),
-      });
-      applySession(res);
-    },
-    [applySession]
-  );
-
   const switchOrganization = useCallback(async (organizationId: string) => {
     const res = await apiRequest<{ token: string; activeOrganization: Organization; activeRole: Role }>(
       '/auth/switch-org',
@@ -132,7 +120,6 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         isAuthenticated: Boolean(user && token),
         login,
         register,
-        demoLogin,
         switchOrganization,
         refreshProfile,
         logout,
